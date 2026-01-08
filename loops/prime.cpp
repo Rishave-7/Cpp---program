@@ -12,5 +12,5 @@ int main(){
     if (r==0){
         cout<<"It is not a prime no."<<endl;
     }
-
+    else cout<<"It is a prime no."<<endl;
 }
